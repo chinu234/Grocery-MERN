@@ -84,7 +84,7 @@ GreenCart is a **full-stack MERN (MongoDB, Express, React, Node.js)** grocery ap
 
 MIT License
 
-Copyright (c) 2025 Antony Judu
+Copyright (c) 2026 Chirayu Lodha
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
